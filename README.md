@@ -111,6 +111,11 @@ Cloud Deployment           Developer Tools
 
 ---
 
+
+![Commit Activity](https://github-readme-activity-graph.vercel.app/graph?username=samuelfreeman&theme=react-dark&hide_border=true)
+
+---
+
 ## 🔝 Top Contributed Repo
 
 ![](https://github-contributor-stats.vercel.app/api?username=samuelfreeman&limit=5&theme=dark&combine_all_yearly_contributions=true)
