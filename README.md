@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋🏾, I’m Samuel Twum Boateng</h1>
 
 <h3 align="center">
-Backend Developer| Cybersecurity | API Engineer |Python, TypeScript , GO & Rust Enthusiast
+Backend Developer | Cybersecurity | API Engineer |Python, TypeScript , GO & Rust Enthusiast
 </h3>
 
 <p align="center">
