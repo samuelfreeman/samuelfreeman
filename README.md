@@ -5,7 +5,7 @@ Backend Developer | Cybersecurity | API Engineer |Python, TypeScript , GO & Rust
 </h3>
 
 <p align="center">
-I’m also known as <strong>SamuelFreeman</strong>. I enjoy building secure, scalable, and reliable backend systems that solve real-world problems.
+I enjoy building secure, scalable, and reliable backend systems that solve real-world problems.
 </p>
 
 ---
@@ -14,12 +14,12 @@ I’m also known as <strong>SamuelFreeman</strong>. I enjoy building secure, sca
 
 I am a passionate Backend Developer with a strong interest in API development, database design, system architecture, and performance optimization.
 
-- 🔭 Currently building backend systems with **Node.js, Express.js, NestJS, Go, PostgreSQL, MySQL, and Redis**
-- 🌱 Exploring **Go, microservices, cloud deployment, DevOps, and system design**
-- 🧠 Interested in **secure APIs, scalable backend architecture, automation, and developer tools**
-- 🤝 Open to collaborating with developers on impactful projects
-- 🚀 I love challenges because they help me grow as an engineer
-- 💬 Ask me about **Backend Development, REST APIs, Databases, Authentication, and Deployment**
+-  Currently building backend systems with **Node.js, Express.js, NestJS, Go, PostgreSQL, MySQL, and Redis**
+-  Exploring **Go, microservices, cloud deployment, DevOps, Rust and system design**
+-  Interested in **secure APIs, scalable backend architecture, automation, and developer tools**
+-  Open to collaborating with developers on impactful projects
+-  I love challenges because they help me grow as an engineer
+-  Ask me about **Backend Development, REST APIs, Databases, Authentication, and Deployment**
 
 ---
 
