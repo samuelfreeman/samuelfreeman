@@ -10,7 +10,6 @@ I enjoy building secure, scalable, and reliable backend systems that solve real-
 
 ---
 
-## 👨🏾‍💻 About Me
 
 I am a passionate Backend Developer with a strong interest in API development, database design, system architecture, and performance optimization.
 
@@ -23,7 +22,7 @@ I am a passionate Backend Developer with a strong interest in API development, d
 
 ---
 
-## 🎥 Featured GIF
+
 
 <div align="center">
   <img src="https://media.giphy.com/media/Rpl1sod1vCXK0L2SUN/giphy.gif" width="85%" style="border-radius: 10px;" />
